@@ -1,0 +1,13 @@
+{
+    "name": "kodespace2015-max/temariliq-telegram-bot",
+    "description": "TemariLiQ Exam Telegram Bot",
+    "require": {
+        "php": ">=7.4",
+        "longman/telegram-bot": "^0.80"
+    },
+    "autoload": {
+        "psr-4": {
+            "Longman\\TelegramBot\\Commands\\": "Commands/"
+        }
+    }
+}
